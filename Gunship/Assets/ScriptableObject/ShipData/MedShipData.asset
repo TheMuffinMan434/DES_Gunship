@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88f330e18a9895048b4c4b9e1817ce48, type: 3}
+  m_Name: MedShipData
+  m_EditorClassIdentifier: 
+  MaxVel: 12
+  MaxAccel: 4
+  Jerk: 12
+  RotationalMaxVel: 3
+  RotationalMaxAccel: 2
+  RotationalJerk: 4
+  Health: 15
+  RecoveryRate: 0.01
+  ManeuverabilityLoss: 0.05
+  Sprite: {fileID: -5209945957445752672, guid: 620188ca921352747bc9852bf77b68db, type: 3}
+  Scale: 2
+  Name: Midsized Menace

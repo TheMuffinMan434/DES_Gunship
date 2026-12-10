@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88f330e18a9895048b4c4b9e1817ce48, type: 3}
+  m_Name: SmallShipData
+  m_EditorClassIdentifier: 
+  MaxVel: 18
+  MaxAccel: 9
+  Jerk: 36
+  RotationalMaxVel: 3.5
+  RotationalMaxAccel: 1.75
+  RotationalJerk: 3.75
+  Health: 10
+  RecoveryRate: 0.01
+  ManeuverabilityLoss: 0.05
+  Sprite: {fileID: 516404339689221158, guid: bee963514b86c464e8eddb2c27f18917, type: 3}
+  Scale: 1
+  Name: Tiny and Furious
